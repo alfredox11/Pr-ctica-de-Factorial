@@ -1,0 +1,90 @@
+body {
+    background: #f5f7fa;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor vertical centrado y ancho adaptable */
+.vertical-container {
+    background: #fff;
+    padding: 2.5rem 2.8rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    width: 100%;
+    max-width: 430px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.4rem;      /* Espacio vertical uniforme entre elementos */
+}
+
+/* Título */
+.titulo {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #1565c0;
+    text-align: center;
+}
+
+/* Label bien alineado */
+.input-label {
+    font-size: 1.08rem;
+    color: #374151;
+    width: 100%;
+    text-align: left;
+    margin-bottom: -0.6rem;
+    margin-top: -0.6rem;
+}
+
+/* Input de texto, vertical y ancho completo */
+.input-field {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    font-size: 1.1rem;
+    border: 2px solid #b0bec5;
+    border-radius: 8px;
+    margin-top: 0.3rem;
+    transition: border-color 0.3s;
+}
+.input-field:focus {
+    border-color: #1565c0;
+    outline: none;
+    box-shadow: 0 0 8px rgba(21, 101, 192, 0.16);
+}
+
+/* Botón ancho completo, espacioso */
+.btn {
+    width: 100%;
+    padding: 1rem 0;
+    font-size: 1.12rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #1565c0, #42a5f5);
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(33, 150, 243, 0.07);
+    transition: background 0.2s;
+}
+.btn:hover {
+    background: linear-gradient(90deg, #1976d2, #90caf9);
+}
+
+/* Resultado bien separado, fondo y colores */
+.resultado {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.22rem;
+    color: #388e3c;
+    background: #f0fff6;
+    border-radius: 7px;
+    text-align: center;
+    margin-top: 0.5rem;
+}
+.resultado.error {
+    color: #d32f2f;
+    background: #ffeaea;
+}

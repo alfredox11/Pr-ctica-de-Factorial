@@ -48,6 +48,7 @@ botonCalcular.addEventListener("click", function() {
     if (!esNumeroEnteroPositivo(valorIngresado)) {
         //si el valor es inválido, mostramos un mensaje de error en el DOM y consola
         divResultado.textContent = "Por favor, ingresa un número entero positivo.";
+        divResultado.classList.add("error"); //agregamos una clase para estilizar el mensaje de error
         console.error("Entrada inválida: debe ser un número entero positivo.");
         return; //salimos de la función para no continuar
     }
@@ -58,6 +59,7 @@ botonCalcular.addEventListener("click", function() {
     const resultado = factorial(numero);
 
     //mostramos el resultado tanto en el DOM como en la consola
+    divResultado.classList.remove("error"); //removemos la clase de error si estaba presente
     divResultado.textContent = `El factorial de ${numero} es ${resultado}.`;
     console.log(`El factorial de ${numero} es ${resultado}.`);
 });

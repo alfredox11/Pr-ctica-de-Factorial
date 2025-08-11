@@ -1,22 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Calculadora de Factorial</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <!-- Entrada del usuario-->
-    <label for="numeroInput">Introduce un numero entero positivo</label>
-    <input type="text" id="numeroInput">
-    <button id="calcularBtn">Calcular Factorial</button>
-
-    <!--para mostrar el resultado-->
-    <div id="resultado"></div>
-
-    <!--se enlaza el archivo JavaScript-->
+    <div class="vertical-container">
+        <h1 class="titulo">Calculadora de Factorial</h1>
+        <label for="numeroInput" class="input-label">Introduce un número entero positivo:</label>
+        <input type="text" id="numeroInput" class="input-field" placeholder="Ejemplo: 15">
+        <button id="calcularBtn" class="btn">Calcular factorial</button>
+        <div id="resultado" class="resultado"></div>
+    </div>
     <script src="script.js"></script>
 </body>
 
